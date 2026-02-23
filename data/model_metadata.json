@@ -1,0 +1,8 @@
+{
+  "model_path": "data/spam_model.joblib",
+  "n_samples": 5169,
+  "label_mapping": {
+    "ham": 0,
+    "spam": 1
+  }
+}
